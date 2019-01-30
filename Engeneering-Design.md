@@ -57,15 +57,21 @@
 |Easy to use|        0     |        0       |         ****      |         1       | 1 |
 |Cost effective|        0        |       0         |       0        |      *****            | 0 |
 
+## Rankings
+1. Excavation of soil
+2. Depth upto which Bot can excavate
+3. Easy to use
+4. Cost effective
+  
 ## Problem definition version 1.1
-### Design a Excavating Bot which excavates soil upto some depth,it should be easily used and cost effective.
+Design a Excavating Bot which excavates soil upto some depth,it should be easily used and cost effective.
 
 
 ## Identify constraints
- 1.Cost should be around 4000-5000 Rs.
- 2.Weight of the bot should be around 2.5-3 Kg.
- 3.Weight of the sample that bot can be lift should be around 300-400 gm.
- 4.Minimum speed that the bot should be around is around 0.5-1 m/s.
+ 1. Cost should be around 4000-5000 Rs.
+ 2. Weight of the bot should be around 2.5-3 Kg.
+ 3. Weight of the sample that bot can be lift should be around 300-400 gm.
+ 4. Minimum speed that the bot should be around is around 0.5-1 m/s.
 
 
 ## Problem definition version 1.2
@@ -73,10 +79,10 @@
 The maximum cost of the excavation bot should be  around 4000-5000 rs and its maximum weight should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is maintained should be around 0.5-1 m/s.
 
-Establish functions
-1.Display different types of message using LCD screen.
-2.Detection of the obstacle infront of using ultrasonic sensor while moving.
-3.It should be controlled by designing the mobile apps using bluetooth module.
+## Establish functions
+1. Display different types of message using LCD screen.
+2. Detection of the obstacle infront of using ultrasonic sensor while moving.
+3. It should be controlled by designing the mobile apps using bluetooth module.
 
 ## Problem definition version 1.3 
 ### Design a Excavation bot which excavates soil upto some depth of.It should be easily usable and cost effective.
