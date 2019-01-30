@@ -1,6 +1,6 @@
-## Need statement: "Exacavation Bot"
-## Designers:Hemanth Sg,H N Shashank,Harish Mirji,Raghuveer
-## Clients:Isro
+## Need statement: "Excavation Bot"
+## Designers: Harish Mirji,H N Shashank,Hemanth Sg,Raghuveer
+## Clients: ISRO
 ## Users:
    # ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be helpful for collecting sample(Mud,Sand and Gravel) for scientific study.
 
@@ -8,10 +8,10 @@
 |  Questions such as  | this question helps the designer to  |
 |---------------------|--------------------------------------|
 |1.For what purpose it should be used?| Identify clients objective|
-|2.Wheather it would excavate soil or gravels?| Identify clients objective|
+|2.Whether it would excavate soil or gravels?| Identify clients objective|
 |3.How much depth it can excavate?|Identify clients objective|
-|4.Wheather it is easy to use or not?|Identify clients objective|
-|5.Wheather it is cost effective?|Identify clients objective|
+|4.Whether it is easy to use or not?|Identify clients objective|
+|5.Whether it is cost effective?|Identify clients objective|
 |6.What's the maximum cost of the bot?|Identify constraints|
 |7.What is the maximum weight of the bot?|Identify constraints|
 |8.What is the maximum weight of the sample it can lift?|Identify constraints|
@@ -49,7 +49,7 @@
 |03|Easy to use|
 |04|Cost effective|
 
-## Pair-wise Comparision Chart(PCC)
+## Pair-wise Comparison Chart(PCC)
 |Objectives| Excavation of soil|Depth upto which bot can excavate|Easy to use|Cost effective|Score|
 |----------|-------------------|---------------------------------|-----------|--------------|-----|
 |Excavation of soil|  ****       |     1        |       1      |       1       | 3 |
@@ -57,7 +57,7 @@
 |Easy to use|        0     |        0       |         ****      |         1       | 1 |
 |Cost effective|        0        |       0         |       0        |      *****            | 0 |
 
-## Problem defination version 1.1
+## Problem definition version 1.1
 ### Design a Excavating Bot which excavates soil upto some depth,it should be easily used and cost effective.
 
 
@@ -68,10 +68,21 @@
  4.Minimum speed that the bot should be around is around 0.5-1 m/s.
 
 
-## Problem defination version 1.2
-### Design a Excavating bot which excavates soil upto some depth of.it should be easily usable and cost effective.
+## Problem definition version 1.2
+### Design a Excavating bot which excavates soil upto some depth of.It should be easily usable and cost effective.
 The maximum cost of the excavation bot should be  around 4000-5000 rs and its maximum weight should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is maintained should be around 0.5-1 m/s.
+
+Establish functions
+1.Display different types of message using LCD screen.
+2.Detection of the obstacle infront of using ultrasonic sensor while moving.
+3.It should be controlled by designing the mobile apps using bluetooth module.
+
+## Problem definition version 1.3 
+### Design a Excavation bot which excavates soil upto some depth of.It should be easily usable and cost effective.
+The maximum cost of the excavation  bot should be around 4000-5000 rs and its maximum weight  should be around 2.5-3 kg.
+The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
+maintained should be around 0.5-1 m/s.It should display the different types of messages using LCD screen.It should detect the obstacle infront of using ultrasonic sensor while moving.It should be controlled by designing the mobile apps using bluetooth module.
     
 
 
