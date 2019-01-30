@@ -12,7 +12,6 @@
 |3.How much depth it can excavate?|Identify clients objective|
 |4.Wheather it is easy to use or not?|Identify clients objective|
 |5.Wheather it is cost effective?|Identify clients objective|
-|5.Whether it is easy to use or not?|Identify constraints|
 |6.What's the maximum cost of the bot?|Identify constraints|
 |7.What is the maximum weight of the bot?|Identify constraints|
 |8.What is the maximum weight of the sample it can lift?|Identify constraints|
@@ -51,12 +50,36 @@
 |04|Cost effective|
 
 ## Pair-wise Comparision Chart(PCC)
-|Objectives| Excavation of soil|Depth upto which bot can excavate|Easy to use|Cost effective|
-|----------|-------------------|---------------------------------|-----------|--------------|
-|Excavation of soil|           |             |             |              |
-|Depth upto which Bot can excavate|           |               |              |              
-|Easy to use|             |               |               |                |
-|Cost effective|                |                |               |                  |
+|Objectives| Excavation of soil|Depth upto which bot can excavate|Easy to use|Cost effective|Score|
+|----------|-------------------|---------------------------------|-----------|--------------|-----|
+|Excavation of soil|  ****       |     1        |       1      |       1       | 3 |
+|Depth upto which Bot can excavate|     0      |   ****        |     1         |     1      | 2 |
+|Easy to use|        0     |        0       |         ****      |         1       | 1 |
+|Cost effective|        0        |       0         |       0        |      *****            | 0 |
+
+## Problem defination version 1.1
+### Design a Excavating Bot which excavates soil upto some depth,it should be easily used and cost effective.
+
+
+## Identify constraints
+ 1.Cost should be around 4000-5000 Rs.
+ 2.Weight of the bot should be around 2.5-3 Kg.
+ 3.Weight of the sample that bot can be lift should be around 300-400 gm.
+ 4.Minimum speed that the bot should be around is around 0.5-1 m/s.
+
+
+## Problem defination version 1.2
+### Design a Excavating bot which excavates soil upto some depth of.it should be easily usable and cost effective.
+The maximum cost of the excavation bot should be  around 4000-5000 rs and its maximum weight should be around 2.5-3 kg.
+The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is maintained should be around 0.5-1 m/s.
+    
+
+
+
+
+
+
+ 
 
 
 
