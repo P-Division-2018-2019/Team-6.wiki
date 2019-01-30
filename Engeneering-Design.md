@@ -1,0 +1,67 @@
+## Need statement: "Exacavation Bot"
+## Designers:Hemanth Sg,H N Shashank,Harish Mirji,Raghuveer
+## Clients:Isro
+## Users:
+   # ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be helpful for collecting sample(Mud,Sand and Gravel) for scientific study.
+
+
+|  Questions such as  | this question helps the designer to  |
+|---------------------|--------------------------------------|
+|1.For what purpose it should be used?| Identify clients objective|
+|2.Wheather it would excavate soil or gravels?| Identify clients objective|
+|3.How much depth it can excavate?|Identify clients objective|
+|4.Wheather it is easy to use or not?|Identify clients objective|
+|5.Wheather it is cost effective?|Identify clients objective|
+|5.Whether it is easy to use or not?|Identify constraints|
+|6.What's the maximum cost of the bot?|Identify constraints|
+|7.What is the maximum weight of the bot?|Identify constraints|
+|8.What is the maximum weight of the sample it can lift?|Identify constraints|
+|9.What is the minimum speed that the bot should be maintained?|Identify constraints|
+|10.How it can display the different type of message?|Establish functions|
+|11.How it will detect the obstacle infront of it while moving?|Establish functions|
+|12.How it should be controlled?|Establish functions|
+
+## Answers
+1. It should be used to excavate soil sample.
+2. It should excavate soil.
+3.
+4. The maximum cost of the bot is around 4000-5000 rupees.
+5. The maximum weight of the bot should be 2.5-3kg.
+6. The maximum weight of the sample it can lift is around 300-400g.
+7. the bot should be maintained with a minimum speed of 0.5-1m/s.
+8. it can display different types of message using LCD screen.
+9. It will detect the obstacle infront of it using Ultrasonic sensor while moving.
+10. It should be controlled by designing the mobile apps using bluetooth module.
+
+  | Observation and from Lit.Survey | Requirements |
+  |---------------------------------|--------------|
+  |1.                                                  |                                         |
+  |2.                                                    |                                         |
+  |3.                                                   |                                         |
+  |4.                                                    |                                         |
+  |5.                                                    |                                         |
+  |6.                                                    |                                         |
+
+ ## Identify client's objectives 
+|Serial no| Objectives |
+|---------|------------|
+|01 |Excavate soil |
+|02|depth upto which bot can excavate|
+|03|Easy to use|
+|04|Cost effective|
+
+## Pair-wise Comparision Chart(PCC)
+|Objectives| Excavation of soil|Depth upto which bot can excavate|Easy to use|Cost effective|
+|----------|-------------------|---------------------------------|-----------|--------------|
+|Excavation of soil|           |             |             |              |
+|Depth upto which Bot can excavate|           |               |              |              
+|Easy to use|             |               |               |                |
+|Cost effective|                |                |               |                  |
+
+
+
+
+
+
+   
+
