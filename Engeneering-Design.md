@@ -96,11 +96,11 @@ maintained should be around 0.5-1 m/s.It should display the different types of m
 
 |Sl.No|Components used | Mechanism/Working principle | Link                           |
 |-----|----------------|-----------------------------|--------------------------------|
-|  1|Aurdino Board |Creats interactive objects|
+|  1|Aurdino Board |Creats interactive objects|blob:https://www.youtube.com/a402de57-8f29-4d8b-ab07-48b4cdb0acd8|
 |  2|Diode|Allows voltage to pass in a single path|
 |  3|Channels|Signal prossesing|
 |  4|Metal|External body of the bot|
-|  5|Transmitters and receivers|Wireless|
+|  5|Transmitters and receivers|Wireless|https://youtu.be/RV5eCzL4044|
 |  6|Motors|Generates force in the form of rotation|
 
 
