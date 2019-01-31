@@ -96,10 +96,10 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 
 |Sl.No|Components used | Mechanism/Working principle | Link                           |
 |-----|----------------|-----------------------------|--------------------------------|
-|  1|Aurdino Board |Creates interactive objects|
+|  1|Aurdino Board |Creates interactive objects|https://youtu.be/nL34zDTPkcs|
 |  2|battery|source of energy|
-|  3|Channels|telecommunication|
-|  4|Metal|External body of the bot|
+|  3|Channels|telecommunication|https://youtu.be/To-L6sHFiY8|
+|  4|Metal|External body of the bot|https://youtu.be/BIPPkqXQrrY|
 |  5|Transmitters and receivers|Wireless controlling system|https://youtu.be/RV5eCzL4044|
 |  6|Motors|Generates rotational force|
 
