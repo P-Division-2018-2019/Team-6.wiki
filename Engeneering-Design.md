@@ -45,7 +45,7 @@
  ## Identify client's objectives 
 |Serial no| Objectives |
 |---------|------------|
-|01|Durable in nature |
+|01|Durable |
 |02|Rugged in nature|
 |03|Easy to use|
 |04|Cost effective|
@@ -60,7 +60,7 @@
 
 ## Rankings
 1. Durable
-2.Rugged in nature
+2. Rugged in nature
 3. Easy to use
 4. Cost effective
   
@@ -81,17 +81,18 @@ The maximum cost of the excavation bot should be  around 4000-5000 rs and its ma
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is maintained should be around 0.5-1 m/s.
 
 ## Establish functions
-1. Display different types of message using LCD screen.
-2. Detection of the obstacle infront of using ultrasonic sensor while moving.
-3. It should be controlled by designing the mobile apps using bluetooth module.
+1. Display different types of messages such as a)Over load
+                                               b)Presence of obstacle.
+2. Dumping and storage.
+3. It should be controlled by the wireless means.
 
 ## Problem definition version 1.3 
- Design a Excavation bot which excavates soil upto some depth of.It should be easily usable and cost effective.
-The maximum cost of the excavation  bot should be around 4000-5000 rs and its maximum weight  should be around 2.5-3 kg.
+           Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
+The maximum cost of the excavation  bot should be around 2500-3000 rs and its maximum weight  should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
-maintained should be around 0.5-1 m/s.It should display the different types of messages using LCD screen.It should detect the obstacle infront of using ultrasonic sensor while moving.It should be controlled by designing the mobile apps using bluetooth module.
+maintained should be around 0.5-1 m/s.It should display the different types of messages such as over load,presence of obstacle.The dumping and storage is controlled by the wireless means.
     
-# Information Gathering
+                                 ## # Information Gathering
 
 
 
