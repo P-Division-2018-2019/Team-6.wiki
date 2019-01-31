@@ -23,7 +23,7 @@
 ## Answers
 1. It should be used to excavate soil sample.
 2. It should excavate soil.
-3.
+3. it should excavate upto depth of 8-10cm from ground.
 4. The maximum cost of the bot is around 4000-5000 rupees.
 5. The maximum weight of the bot should be 2.5-3kg.
 6. The maximum weight of the sample it can lift is around 300-400g.
