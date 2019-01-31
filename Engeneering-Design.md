@@ -1,4 +1,4 @@
-## Need statement: "Excavation Bot"
+### ### ## Need statement: "Excavation Bot"
 ## Designers: H N Shashank,Hemanth Sg,Raghuveer M,Harish Mirji
 ## Clients: ISRO
 ## Users:ISRO
@@ -90,7 +90,7 @@ The maximum cost of the excavation  bot should be around 4000-5000 rs and its ma
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
 maintained should be around 0.5-1 m/s.It should display the different types of messages using LCD screen.It should detect the obstacle infront of using ultrasonic sensor while moving.It should be controlled by designing the mobile apps using bluetooth module.
     
-
+# Information Gathering
 
 
 
