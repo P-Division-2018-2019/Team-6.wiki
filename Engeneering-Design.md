@@ -87,7 +87,7 @@ The maximum weight of sample that the bot can lift should be around 300-400gm an
 3. It should be controlled by the wireless means.
 
 ## Problem definition version 1.3 
-           Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
+  Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
 The maximum cost of the excavation  bot should be around 2500-3000 rs and its maximum weight  should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
 maintained should be around 0.5-1 m/s.It should display the different types of messages such as over load,presence of obstacle.The dumping and storage is controlled by the wireless means.
@@ -96,8 +96,12 @@ maintained should be around 0.5-1 m/s.It should display the different types of m
 
 |Sl.No|Components used | Mechanism/Working principle | Link                           |
 |-----|----------------|-----------------------------|--------------------------------|
-|  1|Aurdino |
-
+|  1|Aurdino Board |Creats interactive objects|
+|  2|Diode|Allows voltage to pass in a single path|
+|  3|Channels|Signal prossesing|
+|  4|Metal|External body of the bot|
+|  5|Transmitters and receivers|Wireless|
+|  6|Motors|Generates force in the form of rotation|
 
 
  
