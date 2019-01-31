@@ -64,7 +64,7 @@
 4. Cost effective
   
 ## Problem definition version 1.1
-Design a Excavating Bot which excavates soil upto some depth,it should be easily used and cost effective.
+Design a Excavating Bot which excavates soil upto certain depth,it should be easily used and cost effective.
 
 
 ## Identify constraints
