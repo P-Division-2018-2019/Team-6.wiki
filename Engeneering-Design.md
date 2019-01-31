@@ -1,5 +1,5 @@
 ### Need statement: "Excavation Bot"
-## Designers: H N Shashank,Hemanth Sg,Raghuveer M,Harish Mirji
+## Designers: Harish Mirji,H N Shashank,Hemanth Sg,Raghuveer M.
 ## Clients: ISRO
 ## Users:ISRO
    # ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be helpful for collecting sample(Mud,Sand and Gravel) for scientific study.
@@ -69,9 +69,9 @@ Design a Excavating Bot which is durable and rugged in nature,it should be easil
 
 
 ## Identify constraints
- 1. Cost should be around 2500-3000Rs.
+ 1. Cost should be around 2500-3000 Rs.
  2. Weight of the bot should be around 2.5-3 Kg.
- 3. Weight of the sample that bot can be lift should be around 300-400 gm.
+ 3. Weight of the sample that bot can be lift should be around 300-400 grams
  4. Minimum speed that the bot should be around is around 0.1-0.15 m/s.
 
 
@@ -90,18 +90,18 @@ The maximum weight of sample that the bot can lift should be around 300-400gm an
   Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
 The maximum cost of the excavation  bot should be around 2500-3000 rs and its maximum weight  should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
-maintained should be around 0.5-1 m/s.It should display the different types of messages such as over load,presence of obstacle.The dumping and storage is controlled by the wireless means.
+maintained should be around 0.5-1 m/s.The dumping and storage is controlled by the wireless means.It should display the different types of messages such as over load,presence of obstacle.The dumping and storage is controlled by the wireless means.
     
-                                 ## # Information Gathering
+                                 #  Information Gathering
 
 |Sl.No|Components used | Mechanism/Working principle | Link                           |
 |-----|----------------|-----------------------------|--------------------------------|
-|  1|Aurdino Board |Creats interactive objects|
-|  2|Diode|Allows voltage to pass in a single path|
-|  3|Channels|Signal prossesing|
+|  1|Aurdino Board |Creates interactive objects|
+|  2|battery|source of energy|
+|  3|Channels|telecommunication|
 |  4|Metal|External body of the bot|
-|  5|Transmitters and receivers|Wireless|https://youtu.be/RV5eCzL4044|
-|  6|Motors|Generates force in the form of rotation|
+|  5|Transmitters and receivers|Wireless controlling system|https://youtu.be/RV5eCzL4044|
+|  6|Motors|Generates rotational force|
 
 
  
