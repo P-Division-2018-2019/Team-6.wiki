@@ -44,8 +44,8 @@
  ## Identify client's objectives 
 |Serial no| Objectives |
 |---------|------------|
-|01 |Excavate soil |
-|02|depth upto which bot can excavate|
+|01|Durable in nature |
+|02|Rugged in nature|
 |03|Easy to use|
 |04|Cost effective|
 
