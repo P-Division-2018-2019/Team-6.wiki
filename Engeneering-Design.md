@@ -1,5 +1,5 @@
 ### Need statement: "Excavation Bot"
-## Designers: Harish Mirji,H N Shashank,Hemanth Sg,Raghuveer M.
+## Designers: H N Shashank,Hemanth Sg,Raghuveer M,Harish Mirji
 ## Clients: ISRO
 ## Users:ISRO
    # ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be helpful for collecting sample(Mud,Sand and Gravel) for scientific study.
