@@ -1,4 +1,4 @@
-### ### ## Need statement: "Excavation Bot"
+### Need statement: "Excavation Bot"
 ## Designers: H N Shashank,Hemanth Sg,Raghuveer M,Harish Mirji
 ## Clients: ISRO
 ## Users:ISRO
