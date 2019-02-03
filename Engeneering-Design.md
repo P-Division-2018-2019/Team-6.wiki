@@ -1,5 +1,5 @@
 ### Need statement: "Excavation Bot"
-## Designers: H N Shashank,Hemanth Sg,Raghuveer M,Harish Mirji
+## Designers: H N Shashank, Hemanth Sg, Harish Mirji, Raghuveer M.
 ## Clients: ISRO
 ## Users:ISRO
    # ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be helpful for collecting sample(Mud,Sand and Gravel) for scientific study.
@@ -28,7 +28,7 @@
 5. The maximum weight of the bot should be 2.5-3kg.
 6. The maximum weight of the sample it can lift is around 300-400g.
 7. the bot should be maintained with a minimum speed of 0.1-1-0.15m/s.
-8. it can display different types of messages such as a)Over load
+8. it can display different types of messages such as a)Over load.
                                                       b)Presence of obstacle.
 9. It will detect the obstacle infront of it while moving.
 10. It should be controlled by the wireless means.
