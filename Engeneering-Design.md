@@ -72,7 +72,7 @@ Design a Excavating Bot which is durable and rugged in nature,it should be easil
  1. Cost should be around 2500-3000 Rs.
  2. Weight of the bot should be around 2.5-3 Kg.
  3. Weight of the sample that bot can be lift should be around 300-400 grams
- 4. Minimum speed that the bot should be around is around 0.1-0.15 m/s.
+ 4. Minimum speed that the bot should be around 0.1-0.15 m/s.
 
 
 ## Problem definition version 1.2
@@ -83,7 +83,7 @@ The maximum weight of sample that the bot can lift should be around 300-400gm an
 ## Establish functions
 1. Display different types of messages such as a)Over load
                                                b)Presence of obstacle.
-2. Dumping and storage.
+2. Dumping and storage sample.
 3. It should be controlled by the wireless means.
 
 ## Problem definition version 1.3 
