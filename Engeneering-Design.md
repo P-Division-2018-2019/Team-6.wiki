@@ -102,6 +102,31 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 |  4|Metal|External body of the bot|https://youtu.be/BIPPkqXQrrY|
 |  5|Transmitters and receivers|Wireless controlling system|https://youtu.be/RV5eCzL4044|
 |  6|Motors|Generates rotational force|
+ 
+![](https://journalbitcoin.com/wp-content/uploads/2019/01/Nuclear-Robotics.jpg)
+
+***
+
+
+![](https://www.3dprintersonlinestore.com/image/data/News/1/3d-printable-multi-purpose-talking-robot-platform-7.jpg)
+
+***
+
+
+![](http://www.botmag.com/wp-content/uploads/2015/05/IMG_3296.jpg)
+
+***
+
+
+![](http://www.philipmetzger.com/wp-content/uploads/2015/05/P5221211.jpg)
+***
+
+
+                     
+     
+           
+
+  
 
 
  
