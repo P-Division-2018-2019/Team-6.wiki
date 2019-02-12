@@ -28,14 +28,21 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 |  Movement  |  Wheel  | Roller  |  Robotic Legs | Flight |
 |  Detect the obstacle | IR Sensor | Camera  |
 
+## Design 1.
+
 
 ![](https://user-images.githubusercontent.com/46956108/52662278-e0037b80-2f29-11e9-958f-172714e117ed.jpg)
 
-
+## Design 2.
 
 ![](https://user-images.githubusercontent.com/46956108/52662846-3fae5680-2f2b-11e9-9e31-e257b9203615.jpg))
 
 
+## Design 3.
+
+![](https://user-images.githubusercontent.com/46956108/52663081-d4b14f80-2f2b-11e9-8c2e-374baa7ea416.jpg))
+
+## Design 4.
 
 ![](https://user-images.githubusercontent.com/46956108/52662946-87cd7900-2f2b-11e9-96c3-09ee0545b2cd.jpg)
 
