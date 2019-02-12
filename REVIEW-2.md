@@ -24,7 +24,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 |          Functions              |      Mean 1          |      Mean 2         |        Mean 3          | Mean 4     |
 |---------------------------------|----------------------|---------------------|------------------------|------------|
 |    Receiving the signals     |  Wired  |   Wireless    |   Hand motion       | voice control |
-| Excavate and Dump the excavated material| Robotic hands | Toothed picker | Toothless |
+| Excavate and Dump the excavated material| Robotic hands | Toothed picker | Toothless | Cylindrical pickers |
 |  Movement  |  Wheel  | Roller  |  Robotic Legs | Flight |
 |  Detect the obstacle | IR Sensor | Camera  |
 
