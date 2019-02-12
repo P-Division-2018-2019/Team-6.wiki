@@ -1,3 +1,34 @@
 ###  Task 2.1:For the video shown, formulate  the problem definition by distinct objectives, constraints and functions.
 ---------------------------------------------------------------------------------------------------------------------------
 ##  Problem definition:
+ Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
+The maximum cost of the excavation  bot should be around 2500-3000 rupees and its maximum weight  should be around 2.5-3 kg.
+The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
+maintained should be around 0.5-1 m/s.The dumping and storage is controlled by the wireless means, It should display the different types of messages such as over load,presence of obstacle. The dumping and storage is controlled by the wireless means.
+    
+### Task 2.2:List the inputs,outputs of the system and represent black box model.
+
+|                 inputs           |            outputs         |
+|----------------------------------|----------------------------|
+|  Electrical energy   |   Mechanical  work    |
+|  Data    |     Display Message  |
+|  Battery |               |
+
+### Task 2.3:List the functions of the system shown in the video
+ 1. Receiving the signals.
+ 2. Excavate and Dump the excavated material in storage box.
+ 3. Move according to Programming code or signals.
+ 4. Detecting the obstacle.
+
+### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
+|          Functions              |      Mean 1          |      Mean 2         |        Mean 3          |
+|---------------------------------|----------------------|---------------------|------------------------|
+|    Receiving the signals     |  Wired  |   Wireless    |   Hand motion       | voice control |
+| Excavate and Dump the excavated material| Robotic hands | Toothed picker | Toothless |
+|  Movement  |  Wheel  | Roller  |  Robotic Legs | Flight |
+|  Detect the obstacle | IR Sensor | Camera  |
+
+
+
+
+
