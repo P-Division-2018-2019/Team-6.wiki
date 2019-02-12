@@ -12,7 +12,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 |----------------------------------|----------------------------|
 |  Electrical energy   |   Mechanical  work    |
 |  Data    |     Display Message  |
-|  Battery |               |
+|  Battery |    Notification           |
 
 ### Task 2.3:List the functions of the system shown in the video
  1. Receiving the signals.
