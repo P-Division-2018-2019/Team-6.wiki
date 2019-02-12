@@ -21,8 +21,8 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
  4. Detecting the obstacle.
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
-|          Functions              |      Mean 1          |      Mean 2         |        Mean 3          |
-|---------------------------------|----------------------|---------------------|------------------------|
+|          Functions              |      Mean 1          |      Mean 2         |        Mean 3          | Mean 4     |
+|---------------------------------|----------------------|---------------------|------------------------|------------|
 |    Receiving the signals     |  Wired  |   Wireless    |   Hand motion       | voice control |
 | Excavate and Dump the excavated material| Robotic hands | Toothed picker | Toothless |
 |  Movement  |  Wheel  | Roller  |  Robotic Legs | Flight |
