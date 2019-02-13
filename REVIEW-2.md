@@ -26,7 +26,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
  4. Storage.
 
 ***
-
+![](https://user-images.githubusercontent.com/46956108/52704203-049d3900-2fa6-11e9-86b9-4d93d26c4331.PNG)
 
 
 ***
