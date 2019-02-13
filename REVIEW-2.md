@@ -33,8 +33,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks .
 
 
-![](https://user-images.githubusercontent.com/46956108/52663416-9d8f6e00-2f2c-11e9-9f09-092312aaf37a.jpg))
-
+![](https://user-images.githubusercontent.com/46956108/52705567-38c62900-2fa9-11e9-9764-a4c7a4acacc0.PNG)
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 |          Functions              |      Mean 1          |      Mean 2         |        Mean 3          | Mean 4     |
