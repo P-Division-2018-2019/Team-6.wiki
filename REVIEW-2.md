@@ -4,7 +4,7 @@
  Design a Excavating Bot which is durable and rugged in nature.It should be easily usable and cost effective.
 The maximum cost of the excavation  bot should be around 2500-3000 rupees and its maximum weight  should be around 2.5-3 kg.
 The maximum weight of sample that the bot can lift should be around 300-400gm and minimum speed with which bot is
-maintained should be around 0.5-1 m/s.The dumping and storage is controlled by the wireless means, It should display the different types of messages such as over load,presence of obstacle. The dumping and storage is controlled by the wireless means.
+maintained should be around 0.5-1 m/s.The dumping and storage is controlled by the wireless means, It should display the different types of messages such as over load,presence of obstacle. The dumping and storage is controlled by remote control.
     
 ### Task 2.2:List the inputs,outputs of the system and represent black box model.
 
@@ -20,11 +20,10 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 ![](https://user-images.githubusercontent.com/46956108/52663853-93ba3a80-2f2d-11e9-83f0-4c3187dc4a55.jpg))
 
 ### Task 2.3:List the functions of the system shown in the video
- 1. Resiving the signal and act according to that.
+ 1. Recieving the signal and act according to that.
  2. Move according to Programming code or signals.
  3. Excavation.
  4. Storage.
- 5. Indication of over load.
 
 ***
 
