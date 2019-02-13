@@ -28,7 +28,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 ***
 
 
-![](https://user-images.githubusercontent.com/46956108/52663740-4b028180-2f2d-11e9-8318-4ce94e89f74c.jpeg))
+![](https://user-images.githubusercontent.com/46956108/52698741-2db7cc80-2f9a-11e9-9068-ca3c51845ce9.PNG)
 
 ***
 ### 2.3.2 Write the glass box representation of the system in terms of functional blocks .
