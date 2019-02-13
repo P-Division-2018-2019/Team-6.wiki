@@ -10,7 +10,7 @@ maintained should be around 0.5-1 m/s.The dumping and storage is controlled by t
 
 |                 inputs           |            outputs         |
 |----------------------------------|----------------------------|
-|  Electrical energy   |   Mechanical  work    |
+|  AC Supply   |   Mechanical  work    |
 |  Data    |     Display Message  |
 |  Battery |    Notification           |
 
