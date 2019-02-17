@@ -45,8 +45,8 @@
  ## Identify client's objectives 
 |Serial no| Objectives |
 |---------|------------|
-|01|Durable |
-|02|Rugged in nature|
+|01| Rugged in nature|
+|02|Durable |
 |03|Easy to use|
 |04|Cost effective|
 
@@ -59,8 +59,8 @@
 |Cost effective|        0        |       0         |       0        |      *****            | 0 |
 
 ## Rankings
-1. Durable
-2. Rugged in nature
+1. Rugged in nature
+2. Durable
 3. Easy to use
 4. Cost effective
   
