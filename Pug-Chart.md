@@ -8,10 +8,10 @@
 ## Assign weightage for the stated objectives.
 |         Objectives         |        Weightage     |
 |----------------------------|----------------------|
-|Rugged in nature|        |
-|Durable|    |
-|Easy to use|  |
-|Cost effective|   |
+|Rugged in nature|    8    |
+|Durable|  7  |
+|Easy to use| 5 |
+|Cost effective| 3  |
 
 # Pug Chart
 |Objectives               |    Weightage   |  Design idea 1|  Design idea 2 |   Design idea 3 |  Design idea 4 |
