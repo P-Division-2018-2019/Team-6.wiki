@@ -26,21 +26,21 @@
                              
  |               |  Sub system 2  |  Sub system 3  | Sub system 4    |
  |---------------|----------------|----------------|-----------------|
- | Material Interaction |                 |                 |                |
- | Energy Intraction    |                 |                 |                |
- | Data Interaction     |                 |                 |                |
+ | Material Interaction |       No          |       No          |     No           |
+ | Energy Interaction    |      No          |      No           |    No            |
+ | Data Interaction     |       Yes        |      Yes           |    Yes            |
  | Spatial Interaction  |                 |                 |                |
 
  Explanation:
                                                                
 
-### ForSub System 2
+### For Sub System 2
 
 |                 |  Sub system 1   |      Sub system 3          |     Sub system  4   |
 |-----------------|-----------------|----------------------------|---------------------|
-| Material Interaction |                 |                  |                   | 
-| Energy Interaction   |                 |                  |                   |
-| Data Interaction     |                 |                  |                   |
+| Material Interaction |    No             |       No           |        No           | 
+| Energy Interaction   |    No             |       No           |      No             |
+| Data Interaction     |    Yes             |        No          |       No            |
 | Spatial Interaction  |                 |                  |                   |
 
 Explanation:
@@ -50,9 +50,9 @@ Explanation:
 
 |                  |   Sub system 1      |     Sub system 2     |    Sub system 4     | 
 |------------------|---------------------|----------------------|---------------------|
-| Material Interaction |                  |                |                  |
-| Energy Interaction   |                  |                |                  |
-| Data Interaction     |                  |                |                  |
+| Material Interaction |      No            |      No          | No                 |
+| Energy Interaction   |        NO          |        NO        |   NO               |
+| Data Interaction     |         Yes         |         No       |    No              |
 | Spatial Interaction  |                  |                |                  |
 
 Explanation:
@@ -61,9 +61,9 @@ Explanation:
 
 |                     |   Sub System 1     |      Sub System   2  |        Sub System 3    |
 |---------------------|--------------------|----------------------|------------------------|
-|  Material Interaction |                |                   |                 |
-| Energy Interaction    |                |                   |                 |
-|  Data Interaction     |                |                   |                 |
+|  Material Interaction |      No        |       No            |      Yes           |
+| Energy Interaction    |         No       |    No               |       No          |
+|  Data Interaction     |        Yes        |     No              |        No         |
 |  Spatial Interaction  |                |                   |                 |
 
 Explanation:
