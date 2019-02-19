@@ -15,13 +15,52 @@
   3.  Data interaction
   4.  Spatial interaction
 
-### For System 1
+### For Sub System 1
 
-### For System 2
+                             
+ |               |  Sub system 2  |  Sub system 3  | Sub system 4    |
+ |---------------|----------------|----------------|-----------------|
+ | Material Interaction |                 |                 |                |
+ | Energy Intraction    |                 |                 |                |
+ | Data Interaction     |                 |                 |                |
+ | Spatial Interaction  |                 |                 |                |
 
-### For System 3
+ Explanation:
+                                                               
 
-### For System 4
+### ForSub System 2
+
+|                 |  Sub system 1   |      Sub system 3          |     Sub system  4   |
+|-----------------|-----------------|----------------------------|---------------------|
+| Material Interaction |                 |                  |                   | 
+| Energy Interaction   |                 |                  |                   |
+| Data Interaction     |                 |                  |                   |
+| Spatial Interaction  |                 |                  |                   |
+
+Explanation:
+
+
+### For Sub System 3
+
+|                  |   Sub system 1      |     Sub system 2     |    Sub system 4     | 
+|------------------|---------------------|----------------------|---------------------|
+| Material Interaction |                  |                |                  |
+| Energy Interaction   |                  |                |                  |
+| Data Interaction     |                  |                |                  |
+| Spatial Interaction  |                  |                |                  |
+
+Explanation:
+
+### For Sub System 4
+
+|                     |   Sub System 1     |      Sub System   2  |        Sub System 3    |
+|---------------------|--------------------|----------------------|------------------------|
+|  Material Interaction |                |                   |                 |
+| Energy Interaction    |                |                   |                 |
+|  Data Interaction     |                |                   |                 |
+|  Spatial Interaction  |                |                   |                 |
+
+Explanation:
 
 
 
