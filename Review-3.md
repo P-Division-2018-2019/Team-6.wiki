@@ -29,7 +29,7 @@
  | Material Interaction |       No          |       No          |     No           |
  | Energy Interaction    |      No          |      No           |    No            |
  | Data Interaction     |       Yes        |      Yes           |    Yes            |
- | Spatial Interaction  |       Yes          |                 |                |
+ | Spatial Interaction  |       No         |         No        |       No         |
 | Explanation: Because there is data transfer takes place between sub system 1 with sub systems 2,3 & 4 and |
  
                                                                
@@ -41,8 +41,8 @@
 | Material Interaction |    No             |       No           |        No           | 
 | Energy Interaction   |    No             |       No           |      No             |
 | Data Interaction     |    Yes             |        No          |       No            |
-| Spatial Interaction  |                 |                  |                   |
-| Explanation:Data transfer takes place between sub system 2 with 1.|
+| Spatial Interaction  |     No            |    Yes              |      No             |
+| Explanation:Data transfer takes place between sub system 2 with 1 and as the bot moves storage box is also will move.|
 
 
 ### For Sub System 3
@@ -52,8 +52,8 @@
 | Material Interaction |      No            |      No          | No                 |
 | Energy Interaction   |        NO          |        NO        |   NO               |
 | Data Interaction     |         Yes         |         No       |    No              |
-| Spatial Interaction  |                  |                |                  |
-| Explanation:Transfer of data takes place between sub system 3 with 1.|
+| Spatial Interaction  |        No          |      Yes          |      No            |
+| Explanation:Transfer of data takes place between sub system 3 with 1 and as the bot moves storage box is also will move |
 
 ### For Sub System 4
 
@@ -62,7 +62,7 @@
 |  Material Interaction |      No        |       No            |      Yes           |
 | Energy Interaction    |         No       |    No               |       No          |
 |  Data Interaction     |        Yes        |     No              |        No         |
-|  Spatial Interaction  |                |                   |                 |
+|  Spatial Interaction  |       No         |   Yes                |    No             |
 | Explanation:There is material transfer takes place between sub system 4 with 3. 
 
 
