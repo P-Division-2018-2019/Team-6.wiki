@@ -24,7 +24,7 @@
 | -Score| | -3| 0| -23|-8 |
 | Total| | +30| 0| -15| 7|
 
-### The Best Concept selected is
+### The Best Concept selected is Design No.1
 
 
 ### Justification:
@@ -34,11 +34,11 @@
 |   |Durable|  |     |
 |   |Easy to use| | |
 |   |Cost effective| | |
-|  2 | Rugged in nature |   |      |
+|  3 | Rugged in nature |   |      |
 |  |Durable|  |     |
 |   |Easy to use| | |
 |   |Cost effective| | |
-|  3 | Rugged in nature |   |      |
+|  4 | Rugged in nature |   |      |
 |   |Durable|  |     |
 |   |Easy to use| | |
 |   |Cost effective| | |
