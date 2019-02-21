@@ -30,8 +30,8 @@
  | Energy Interaction    |      No          |      No           |    No            |
  | Data Interaction     |       Yes        |      Yes           |    Yes            |
  | Spatial Interaction  |       Yes          |                 |                |
-
- Explanation: Because there is 
+| Explanation: Because there is data transfer takes place between sub system 1 with sub systems 2,3 & 4 and |
+ 
                                                                
 
 ### For Sub System 2
@@ -42,8 +42,7 @@
 | Energy Interaction   |    No             |       No           |      No             |
 | Data Interaction     |    Yes             |        No          |       No            |
 | Spatial Interaction  |                 |                  |                   |
-
-Explanation:
+| Explanation:Data transfer takes place between sub system 2 with 1.|
 
 
 ### For Sub System 3
@@ -54,8 +53,7 @@ Explanation:
 | Energy Interaction   |        NO          |        NO        |   NO               |
 | Data Interaction     |         Yes         |         No       |    No              |
 | Spatial Interaction  |                  |                |                  |
-
-Explanation:
+| Explanation:Transfer of data takes place between sub system 3 with 1.|
 
 ### For Sub System 4
 
@@ -65,8 +63,7 @@ Explanation:
 | Energy Interaction    |         No       |    No               |       No          |
 |  Data Interaction     |        Yes        |     No              |        No         |
 |  Spatial Interaction  |                |                   |                 |
-
-Explanation:
+| Explanation:There is material transfer takes place between sub system 4 with 3. 
 
 
 
