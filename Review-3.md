@@ -14,6 +14,9 @@
 
 ![](https://user-images.githubusercontent.com/46956242/53158148-f627d080-35e8-11e9-9de5-7eb0d9e0a9c2.PNG)
 
+
+***
+
 ## Types of Interaction:
   1.  ### Material interaction:
         Solids,Liquids, and Gases that flow from one sub system to next.
