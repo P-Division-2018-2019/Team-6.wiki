@@ -16,13 +16,13 @@
 # Pug Chart
 |Objectives               |    Weightage   |  Design idea 1|  Design idea 2 |   Design idea 3 |  Design idea 4 |
 |-------------------------|----------------|---------------|----------------|-----------------|----------------|
-|Rugged in nature| 8 | | | | |
-|Durable| 7 | | | | | 
-|Easy to use| 5 | | | | |
-|Cost effective| 3 | | | | |
-| +Score| | | | | |
-| -Score| | | | | |
-| Total| | | | | |
+|Rugged in nature| 8 |++ | Datum|+ |- |
+|Durable| 7 |+ |Datum | -|+ | 
+|Easy to use| 5 |++ | Datum|-- |+ |
+|Cost effective| 3 |- | Datum|-- |+ |
+| +Score| | +33|0 |+8 | 15|
+| -Score| | -3| 0| -23|-8 |
+| Total| | +30| 0| -15| 7|
 
 ### The Best Concept selected is
 
