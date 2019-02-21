@@ -2,7 +2,7 @@
 
 
 ### Identified sub system list:
-|SL.NO|  Sub System 1  |
+|Sl.NO|  Sub System 1  |
 |-----|----------------|
 |1|Receiving signals & act according to it|
 |2|Movement|
@@ -13,7 +13,7 @@
   1.  ### Material interaction:
         Solids,Liquids, and Gases that flow from one sub system to next.
   2.  ### Energy interaction:
-        Energy that must be transmitted or shiielded between sub systems.
+        Energy that must be transmitted or shielded between sub systems.
   3.  ### Data interaction:
         Signals(tactile,acoustic,electrical,visual,etc..)that must be proceeded from one sub system to the next.
   4.  ### Spatial interaction:
@@ -29,9 +29,9 @@
  | Material Interaction |       No          |       No          |     No           |
  | Energy Interaction    |      No          |      No           |    No            |
  | Data Interaction     |       Yes        |      Yes           |    Yes            |
- | Spatial Interaction  |                 |                 |                |
+ | Spatial Interaction  |       Yes          |                 |                |
 
- Explanation:
+ Explanation: Because there is 
                                                                
 
 ### For Sub System 2
