@@ -30,18 +30,18 @@
 ### Justification:
 |Design idea no| Objective               | Score Given |  Justification                                              |
 |--------------|-------------------------|-------------|-------------------------------------------------------------|
-|  1 |Rugged in nature  |   |      |
-|   |Durable|  |     |
-|   |Easy to use| | |
-|   |Cost effective| | |
-|  3 | Rugged in nature |   |      |
-|  |Durable|  |     |
-|   |Easy to use| | |
-|   |Cost effective| | |
-|  4 | Rugged in nature |   |      |
-|   |Durable|  |     |
-|   |Easy to use| | |
-|   |Cost effective| | |
+|  1 |Rugged in nature  |  +16 |      |
+|   |Durable| +7 |     |
+|   |Easy to use|+10 | |
+|   |Cost effective| -3| |
+|  3 | Rugged in nature |+8   |      |
+|  |Durable|  -7|     |
+|   |Easy to use|-10 | |
+|   |Cost effective|-6 | |
+|  4 | Rugged in nature | -8  |      |
+|   |Durable|  +7|     |
+|   |Easy to use|+5 | |
+|   |Cost effective|+3 | |
 
 
 
