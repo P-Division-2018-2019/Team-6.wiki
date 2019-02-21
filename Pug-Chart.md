@@ -30,7 +30,7 @@
 ### Justification:
 |Design idea no| Objective               | Score Given |  Justification                                              |
 |--------------|-------------------------|-------------|-------------------------------------------------------------|
-|  1 |Rugged in nature  |  +16 |      |
+|  1 |Rugged in nature  |  +16 |It can      |
 |   |Durable| +7 |     |
 |   |Easy to use|+10 | |
 |   |Cost effective| -3| |
