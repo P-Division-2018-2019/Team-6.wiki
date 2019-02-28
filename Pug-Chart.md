@@ -34,10 +34,10 @@
 |   |Durable| +7 | long life of belt drive    |
 |   |Easy to use|+10 | used through remote control and low maintenance of belt drive |
 |   |Cost effective| -3| standard parts used,hence amount of iron used is more|
-|  3 | Rugged in nature |+8   |      |
-|  |Durable|  -7|     |
-|   |Easy to use|-10 | |
-|   |Cost effective|-6 | |
+|  3 | Rugged in nature |+8   | robotics legs makes bot stable |
+|  |Durable|  -7| amount of power required is high by this bot |
+|   |Easy to use|-10 | movement of bot(legs) is slow|
+|   |Cost effective|-6 | has the robotic legs & camera is used so its more expensive|
 |  4 | Rugged in nature | -8  |      |
 |   |Durable|  +7|     |
 |   |Easy to use|+5 | |
