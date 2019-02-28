@@ -30,10 +30,10 @@
 ### Justification:
 |Design idea no| Objective               | Score Given |  Justification                                              |
 |--------------|-------------------------|-------------|-------------------------------------------------------------|
-|  1 |Rugged in nature  |  +16 |It can      |
-|   |Durable| +7 |     |
-|   |Easy to use|+10 | |
-|   |Cost effective| -3| |
+|  1 |Rugged in nature  |  +16 |open belt drive is used to excavate soil,use of standard parts |
+|   |Durable| +7 | long life of belt drive    |
+|   |Easy to use|+10 | used through remote control and low maintenance of belt drive |
+|   |Cost effective| -3| standard parts used,hence amount of iron used is more|
 |  3 | Rugged in nature |+8   |      |
 |  |Durable|  -7|     |
 |   |Easy to use|-10 | |
