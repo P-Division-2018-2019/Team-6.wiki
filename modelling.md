@@ -8,5 +8,6 @@
 |5.|Micro servo motor | -------  |   5 gm-cm, 360 degree         |                 |
 |6.| IR sensor |  ----- |          |     1       |
 |7.| container| Acrylic sheet | (10*10*10)cm |  4  |
-|8.| Wheels| rubber wheels |           |   4  |
-|9.| picker |    Light steel         |            |   6    |
+|8.| Wheels| rubber covered wheels |           |   4  |
+|9.| picker |    Light steel         |   it should be toothed at end         |   6    |
+|10.| LED screen | ----------- |   (10*2) cm  |  1 |
