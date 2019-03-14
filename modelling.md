@@ -8,3 +8,5 @@
 |5.|Micro servo motor | -------  |            |                 |
 |6.| IR sensor |  ----- |          |     1       |
 |7.| container| Acrylic sheet | (10*10*10)cm |  4  |
+|8.| Wheels| rubber wheels |           |   4  |
+|9.| picker |             |            |   6    |
