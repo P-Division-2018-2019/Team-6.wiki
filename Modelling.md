@@ -9,3 +9,9 @@
 |8.| Wheels| rubber covered wheels |   Diameter if 6cm        |   4  |
 |9.| picker |    Light steel         |   it should be toothed at end         |   4   
 |10| motor shaft|    fibre     |                  | 2  |
+|11| foam sheet |        |   (30*30)cm   | 1 |
+|12| Nylon rod |        |   20cm  | 1  |
+|13|  nails |   iron   |      |   20   |
+|14| Nut and bolt |      |   20mm  |  10 |
+|15|   Foam board|      | (30*30)cm of 5 mm  |1  |
+|16| L clamp  |  steel   |     |  8  |
