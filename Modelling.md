@@ -15,3 +15,4 @@
 |14| Nut and bolt |      |   20mm  |  10 |
 |15|   Foam board|      | (30*30)cm of 5 mm  |1  |
 |16| L clamp  |  steel   |     |  8  |
+|17| u clamp |  steel |      | 2  |
