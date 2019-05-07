@@ -24,7 +24,7 @@ The maximum weight of sample that the bot can lift should be around 50-100gm.The
  4. Storage.
 
 ***
-![](https://user-images.githubusercontent.com/46956108/52704203-049d3900-2fa6-11e9-86b9-4d93d26c4331.PNG)
+![](https://user-images.githubusercontent.com/46956284/57322635-9b027600-7121-11e9-9fda-2b88efd858b7.PNG)
 
 
 ***
