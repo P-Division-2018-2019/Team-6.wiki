@@ -16,3 +16,5 @@
 |15|   Foam board|      | (30*30)cm of 5 mm  |1  |
 |16| L clamp  |  steel   |     |  8  |
 |17| u clamp |  steel |      | 2  |
+
+![](https://user-images.githubusercontent.com/46956284/57348005-1724aa00-7172-11e9-90a3-7f52f59c74dc.PNG)
