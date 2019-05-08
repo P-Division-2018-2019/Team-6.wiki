@@ -18,3 +18,4 @@
 |17| u clamp |  steel |      | 2  |
 
 ![](https://user-images.githubusercontent.com/46956284/57348005-1724aa00-7172-11e9-90a3-7f52f59c74dc.PNG)
+![](https://user-images.githubusercontent.com/46956284/57348039-37ecff80-7172-11e9-8ed3-a2749e75aa98.png)
